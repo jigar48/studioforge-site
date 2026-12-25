@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/studioforge-site/_next/static/chunks/41jwa8ekve34x.js"
+3:I[39756,["$2"],"default"]
+4:"/studioforge-site/_next/static/chunks/10e4jo6gbh8gw.js"
+5:I[71653,["$2","$4"],"default"]
+6:I[37457,["$2"],"default"]
+7:"/studioforge-site/_next/static/chunks/296o0-902ni3v.js"
+8:I[33656,["$2","$7"],"Site"]
+9:I[22016,["$2","$7"],""]
+a:I[55323,["$2"],"Toasts"]
+11:I[97367,["$2"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+19:I[27201,["$2"],"IconMark"]
+:HL["/studioforge-site/_next/static/chunks/3vzf1gwm_8v0k.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L8",null,{"children":["$","div",null,{"className":"wrap","style":{"paddingBottom":160},"children":["$","div",null,{"className":"phead","children":[["$","h1",null,{"className":"disp d1","children":"Not on this set"}],["$","p",null,{"className":"lede","children":"The page has moved or never existed."}],["$","div",null,{"className":"row","children":[["$","$L9",null,{"className":"btn key","href":"/","children":"Go to the home page"}],["$","$L9",null,{"className":"btn","href":"/demo","children":"Try the demo"}]]}]]}]}]}],[["$","script","script-0",{"src":"/studioforge-site/_next/static/chunks/296o0-902ni3v.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$c"}}]]
+d:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/studioforge-site/_next/static/chunks/3vzf1gwm_8v0k.css","precedence":"next"}],["$","script","script-0",{"src":"/studioforge-site/_next/static/chunks/41jwa8ekve34x.js","async":true}]],["$","html",null,{"lang":"en","className":"Wnl8Vq_variable","children":["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/studioforge-site/_next/static/chunks/10e4jo6gbh8gw.js","async":true}]],"template":["$","$L6",null,{}],"notFound":[["$","$L8",null,{"children":["$","div",null,{"className":"wrap","style":{"paddingBottom":160},"children":["$","div",null,{"className":"phead","children":[["$","h1",null,{"className":"disp d1","children":"Not on this set"}],["$","p",null,{"className":"lede","children":"The page has moved or never existed."}],["$","div",null,{"className":"row","children":[["$","$L9",null,{"className":"btn key","href":"/","children":"Go to the home page"}],["$","$L9",null,{"className":"btn","href":"/demo","children":"Try the demo"}]]}]]}]}]}],[]]}],["$","$La",null,{}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#e4e4e2"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"StudioForge AI"}],["$","meta","1",{"name":"description","content":"Turn a product photo or 3D model into commercials rendered in Blender."}],["$","meta","2",{"name":"application-name","content":"StudioForge AI"}],["$","meta","3",{"property":"og:title","content":"StudioForge AI"}],["$","meta","4",{"property":"og:description","content":"Turn a product photo or 3D model into commercials rendered in Blender."}],["$","meta","5",{"property":"og:site_name","content":"StudioForge AI"}],["$","meta","6",{"property":"og:image","content":"https://jigar48.github.io/studioforge-site/og.jpg"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"A perfume bottle lit on a dark stage, rendered with StudioForge"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"StudioForge AI"}],["$","meta","13",{"name":"twitter:description","content":"Turn a product photo or 3D model into commercials rendered in Blender."}],["$","meta","14",{"name":"twitter:image","content":"https://jigar48.github.io/studioforge-site/og.jpg"}],["$","meta","15",{"name":"twitter:image:alt","content":"A perfume bottle lit on a dark stage, rendered with StudioForge"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/studioforge-site/favicon.ico?favicon.085d2ia9hnuyz.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","19",{"rel":"icon","href":"/studioforge-site/icon.svg?icon.37ef0r46svwui.svg","sizes":"any","type":"image/svg+xml"}],["$","link","20",{"rel":"apple-touch-icon","href":"/studioforge-site/apple-icon.png?apple-icon.104ritqeu_mtu.png","sizes":"180x180","type":"image/png"}],["$","$L19","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$c"}},"u":"$@1b","b":"SFkN0y-tAFWLwAaL5TehY"}
+13:null
+c:300
+1b:true
+c:C
+e:"$undefined"
+b:"$undefined"
+1a:"$undefined"
+14:"$undefined"

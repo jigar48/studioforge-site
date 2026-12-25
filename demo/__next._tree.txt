@@ -1,0 +1,5 @@
+:HL["/studioforge-site/_next/static/chunks/3vzf1gwm_8v0k.css","style"]
+:HL["/studioforge-site/_next/static/media/archivo-s.p.1h4hl0m83hjjz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"demo","h":96,"c":"$Q2"}]]
+0:{"b":"SFkN0y-tAFWLwAaL5TehY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

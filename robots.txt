@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /studio
+Disallow: /api/
+
+Sitemap: https://jigar48.github.io/studioforge-site/sitemap.xml
