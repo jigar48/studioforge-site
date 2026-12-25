@@ -2,4 +2,4 @@
 :HL["/studioforge-site/_next/static/media/archivo-s.p.1h4hl0m83hjjz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"templates","h":96,"c":"$Q2"}]]
-0:{"b":"SFkN0y-tAFWLwAaL5TehY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hbDNJqY8Zh_pVeuzyVDBD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
